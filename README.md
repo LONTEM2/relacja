@@ -48,4 +48,8 @@ Skrypt uruchamia testy i tworzy `Relacja.exe` w katalogu głównym. Testy interf
 
 ## Z czego powstała
 
-JavaScript, CodeMirror 6, sql.js (SQLite w WebAssembly), elkjs oraz C# z WebView2. Licencje bibliotek: [LICENCJE.txt](LICENCJE.txt).
+JavaScript, CodeMirror 6, sql.js (SQLite w WebAssembly), elkjs oraz C# z WebView2.
+
+## Licencja
+
+Kod Relacji: [MIT](LICENSE). Wbudowane biblioteki i krój pisma mają własne licencje, zebrane w [LICENCJE.txt](LICENCJE.txt).
