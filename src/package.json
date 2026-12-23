@@ -1,0 +1,28 @@
+{
+  "name": "relacja",
+  "version": "1.0.0",
+  "description": "Relacja: SQL na żywo i diagram UML bazy w jednym pliku exe",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "sh build.sh"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-sql": "^6.10.0",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/lint": "^6.9.8",
+    "@codemirror/search": "^6.7.3",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.4",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@lezer/highlight": "^1.2.5",
+    "codemirror": "^6.0.2",
+    "elkjs": "^0.12.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "sql.js": "^1.17.0"
+  },
+  "private": true
+}

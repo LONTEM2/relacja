@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Relacja</title><meta name="viewport" content="width=device-width"><style>/*CSS*/</style></head>
+<body>
+<nav id="side" aria-label="Bazy danych">
+  <div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="3" width="11" height="9"/><rect x="15" y="16" width="11" height="9"/><path d="M13 7.500h8V16"/></svg><h1>Relacja</h1><button class="b" id="hide" type="button" title="Ukryj panel (Ctrl+B, B)" aria-label="Ukryj panel boczny"><svg class="ic" viewBox="0 0 16 16"><path d="M2.500 3h11v10h-11zM6 3v10"/></svg></button></div>
+  <ul id="dbs"></ul>
+  <button id="new" type="button" aria-haspopup="menu"><svg class="ic" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg>Nowa baza</button>
+  <p class="tip"><kbd>Ctrl</kbd> <kbd>B</kbd> pokazuje skróty</p>
+  <button id="docb" type="button" aria-expanded="false" aria-controls="docs"><svg class="ic" viewBox="0 0 16 16"><path d="M8 4C6.500 2.800 4.500 2.500 2.500 2.500v10c2 0 4 .300 5.500 1.500 1.500-1.200 3.500-1.500 5.500-1.500v-10C11.500 2.500 9.500 2.800 8 4zM8 4v10"/></svg><span>Dokumentacja SQL</span><kbd>F1</kbd></button>
+</nav>
+<button class="b" id="show" type="button" title="Pokaż panel (Ctrl+B, B)" aria-label="Pokaż panel boczny"><svg class="ic" viewBox="0 0 16 16"><path d="M2.500 3h11v10h-11zM6 3v10"/></svg></button>
+<main id="panes"></main>
+<section id="docs" role="dialog" aria-label="Dokumentacja SQL" hidden>
+  <div class="dtop"><input id="dq" type="text" role="combobox" aria-expanded="true" aria-controls="dlist" aria-label="Szukaj w dokumentacji" placeholder="Szukaj, np. join, klucz obcy, średnia" spellcheck="false" autocomplete="off"><span id="dcount" role="status"></span><button class="b" id="dx" type="button" title="Zamknij (Esc)" aria-label="Zamknij dokumentację"><svg class="ic" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+  <div class="dmain"><div id="dlist" role="listbox" aria-label="Hasła"></div><div id="dbody" tabindex="0"></div></div>
+</section>
+<div id="keys" role="status" hidden></div>
+<div id="toast" role="status" hidden></div>
+<script>/*JS*/</script>
+</body></html>
