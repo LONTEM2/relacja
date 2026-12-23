@@ -24,5 +24,6 @@
     "playwright-core": "^1.66.1",
     "sql.js": "^1.17.0"
   },
-  "private": true
+  "private": true,
+  "license": "MIT"
 }
